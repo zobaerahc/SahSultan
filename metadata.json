@@ -1,0 +1,8 @@
+{
+  "name": "Shah Sultan (R.) Hospital & Diagnostic Center",
+  "description": "Clinic management, doctor directory, chamber schedules, and online serial booking for Shah Sultan (R.) Hospital & Diagnostic Center, Sherpur, Bogura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
